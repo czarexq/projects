@@ -1,92 +1,53 @@
-body {
-  background-image: url(background.jpg);
-  background-size: cover;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
+* {
+  font-family: Arial;
+  margin: 0px;
+}
+
+header, footer {
+  background-color: rgb(0, 0, 0);
+  width: 100%;
+  height: 20px;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 600;
+  padding-bottom: 40px;
+}
+
+footer {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  font-size: 28px;
+}
+
+section {
+  display: flex;
+}
+
+nav {
+  flex: 1;
+  padding: 70px;
+  text-align: center;
+
+}
+
+main {
+  flex: 2;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: 600;
   text-align: center;
 }
 
-* {
-  font-size: 40px;
-  color: white;  
-  font-family: "Cherry Bomb One", system-ui;
-  font-weight: 0;
-  letter-spacing: 4px;
-}
-
-.img1 {
-  width: 500px;
-  height: 270px;
-  border-radius: 45px;
-  border: none;
-  margin-left: 20px;
-  margin-top: 10px;
-  transition: 0.2s;
-  box-shadow: black 10px 10px 10px;
-}
-
-.img1:hover {
-  transform: scale(1.05);
-}
-
-.style1 {
-  border-color: none;
-  border-radius: 34px;
-  border-style: none;
-  box-shadow: black 10px 10px 10px;
-  margin: 20px;
-}
-
 button {
-  transition: 0.2s;
-  cursor: pointer;
-}
-
-
-button:hover {
-  transform: scale(1.1);
-}
-
-.main {
-  transition: 0.3s;
-}
-
-.main:hover {
-  letter-spacing: 6px;
-  color: rgba(255, 255, 255, 0.507);  
-}
-
-.main2 {
-  margin: 100px;
-  transition: 0.3s;
-}
-
-.main2:hover {
-  letter-spacing: 6px;
-  color: rgba(255, 255, 255, 0.507);  
-}
-
-.img2 {
-  width: 400px;
-  height: 260px;
-  border-radius: 45px;
+  width: 65%;
+  height: 80%;
+  margin: 20px;
+  border-radius: 15px;
   border: none;
-  margin-left: 90px;
-  margin-right: 120px;
-  margin-top: 10px;
-  transition: 0.2s;
-  box-shadow: black 10px 10px 10px;
+  font-size: 140%;
+  font-weight: 600;
 }
 
-.img2:hover {
-  transform: scale(1.05);
-}
-
-#result {
-  transition: 0.5s;
-}
-
-#result:hover {
-  letter-spacing: 6px;
-  color: rgba(255, 255, 255, 0.507);  
-}
