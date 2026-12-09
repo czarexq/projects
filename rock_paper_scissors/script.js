@@ -8,16 +8,13 @@ score = {
 }
 
 images = {
-  player_img: document.getElementById("player_img").innerText,
-  bot_img: document.getElementById("bot_img").innerText
+  player_img: document.getElementById("player_img"),
+  bot_img: document.getElementById("bot_img")
 }
 
-function activate() {
+function activate(a) {
   random_num = Math.floor(Math.random() * 3);
-  switch(random_num) {
-    case 0:
-      images.bot_img.innerText == random_num; 
-      console.log(images.bot_img)
-  }
+  images.bot_img.innerText = choices[random_num];
+  images.player_img.innerText = a;
 }
 
