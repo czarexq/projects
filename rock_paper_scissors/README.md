@@ -19,7 +19,7 @@ I came back and fixed my old rock/paper/scissors game, so it looks much better a
 3. Uznip the zip and enjoy!
 
 ## 📸 Preview
-![alt text](<png>)
+![alt text](<show.mp4>)
 ---
 
 My feedback: 
