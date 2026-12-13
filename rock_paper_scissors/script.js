@@ -19,13 +19,13 @@ function activate(a) {
   images.bot_img.innerHTML = choices[random_num];
   images.player_img.innerHTML = '<img src="' + a + '.jpeg" alt="rock" id="choice">';
 
-  if (images.bot_img.innerText == a) {
+  if (images.bot_img.innerHTML == '<img src="' + a + '.jpeg" alt="' + a + '" id="choice">') {
     console.log("remis")
     round_win.innerText = "Tie";
   }
-  else if(a == "rock" && images.bot_img.innerText == "scissors" ||
-    a == "paper" && images.bot_img.innerText == "rock" ||
-    a == "scissors" && images.bot_img.innerText == "paper") 
+  else if(a == "rock" && images.bot_img.innerHTML == '<img src="scissors.jpeg" alt="scissors" id="choice">' ||
+    a == "paper" && images.bot_img.innerHTML == '<img src="rock.jpeg" alt="rock" id="choice">' ||
+    a == "scissors" && images.bot_img.innerHTML == '<img src="paper.jpeg" alt="paper" id="choice">') 
   { 
     round_win.innerText = "You win!!"; 
     score.player.innerText++;
