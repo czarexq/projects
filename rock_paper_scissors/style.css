@@ -93,28 +93,19 @@ article {
 
 #player_img {
   transition: 0.5s;
+  transform: scaleX(-1);
+}
+
+#player_img:hover {
+  transform: scaleX(-1.05);
 }
 
 #bot_img {
   transition: 0.4s;
 }
 
-#player_img:hover {
-  transform: scale(1.05);
-}
-
 #bot_img:hover {
-  transform: scale(1.05);
-}
-
-#bot_img:active {
-  transform: scale(1.06);
-  transition: 0.3s;
-}
-
-#player_img:active {
-  transform: scale(1.06);
-  transition: 0.3s;
+  transform: scaleX(1.05);
 }
 
 #choice {
