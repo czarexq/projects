@@ -1,0 +1,27 @@
+* {
+    font-family: sans-serif;
+}
+
+header {
+    text-align: center;
+    font-size: 42px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+#yes, #no {
+    margin-top: 60px;
+    font-size: 40px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+button {
+    width: 350px;
+    height: 250px;
+}
+
