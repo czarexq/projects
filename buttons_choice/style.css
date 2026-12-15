@@ -1,5 +1,7 @@
 * {
     font-family: sans-serif;
+    margin: 0px;
+    overflow-y: hidden;
 }
 
 header {
@@ -13,7 +15,7 @@ main {
 }
 
 #yes, #no {
-    margin-top: 60px;
+    margin-top: 30px;
     font-size: 40px;
     margin-left: 10px;
     margin-right: 10px;
@@ -23,5 +25,17 @@ main {
 button {
     width: 350px;
     height: 250px;
+    margin: 20px;
+    border-radius: 15px;
+    border: none;
+    font-size: 36px;
+    font-weight: 500;
+    background-color: #1C1C1C;
+    transition: 0.4s;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 0.5px rgba(255, 255, 255, 0.3) solid;
+    color: white;
 }
+
 
