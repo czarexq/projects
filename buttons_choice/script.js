@@ -65,10 +65,10 @@ function no() {
             yes_button.style.width = "100%";   
             yes_button.style.fontSize = "400px";  
             yes_button.style.margin = "0px";  
-            yes_button.style.height = "864px";
+            yes_button.style.height = "1000px";
             yes_button.style.borderRadius = "0px";
 
-            question.innerText = "CLICK YES PLSSSS!!!"; // CHANGE HERE!!! 📍📍📍
+            question.style.display = "none";
 
         default:
             break;
