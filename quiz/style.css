@@ -3,10 +3,11 @@
 a {
   display: none;
 }
-#button5 {
-  display:none;
-  margin-top: 0px;
-  width: 300px;
+
+body {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
 }
 
 * {
@@ -26,6 +27,10 @@ a {
   margin-top: 250px;
 }
 
+header {
+  margin-top: 230px;
+}
+
 header, #question_number, #delete {
   font-size: 45px;
   border-radius: 15px;
@@ -42,14 +47,20 @@ body {
 button {
   color: black;
   border-radius: 15px;
-  border-color: none;
-  border-style: solid;
   letter-spacing: 0px;
   border: none;
   font-size: 22px;
-  box-shadow: 0 0 100px rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
   transition: 0.5s;
-  padding: 16px 24px;
+  padding: 18px;
+  margin: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+  width: 380px;
+}
+
+nav {
+  overflow: hidden;
 }
 
 button:hover {
@@ -65,7 +76,7 @@ button:active {
     box-shadow: 0 0 60px #df0a51; 
     background-color: #df0a51;
     transform: scale(0.95);
-    transition: 0.3s;
+    transition: 0.1s;
 }
 
 
@@ -74,14 +85,20 @@ button:active {
 }
 #question {
   transition: 0.3s;
+  
 }
 #question:hover {
   transform: scale(1.05);
   transition: 0.4s;
   text-shadow: 0 0 15px #ff0055;
+  
 }
 
 
 img {
   border-radius: 30px;
+}
+
+#reset {
+  display: none;
 }
