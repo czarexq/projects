@@ -11,6 +11,7 @@ function finish() {
 }
 function restart_site() {
   location.reload();
+  
 }
 
 
