@@ -4,11 +4,7 @@ a {
   display: none;
 }
 
-body {
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-}
+
 
 * {
   font-family: "Jost", sans-serif;
@@ -28,7 +24,7 @@ body {
 }
 
 header {
-  margin-top: 230px;
+  margin-top: 180px;
 }
 
 header, #question_number, #delete {
@@ -42,7 +38,16 @@ body {
   background-size: cover;
   background-repeat: no-repeat;
   background-size: cover;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
 }
+
+article {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
 
 button {
   color: black;
@@ -80,11 +85,12 @@ button:active {
 }
 
 
-#question, #score, #score_text {
-  font-size: 30px;
+ #score, #score_text {
+  font-size: 50px;
 }
 #question {
   transition: 0.3s;
+  font-size: 30px;
   
 }
 #question:hover {
@@ -97,8 +103,13 @@ button:active {
 
 img {
   border-radius: 30px;
+  width: 400px;
+  height: 400px;
 }
 
-#reset {
+#restart {
   display: none;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
 }

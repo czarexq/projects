@@ -1,4 +1,14 @@
-
+let score = document.getElementById("score");
+let restart = document.getElementById("restart");
+let img_hid = document.getElementById("img_hid"); 
+let credits = document.getElementById("credits");
+function finish() {
+  question.innerText = `Great job!! You scored ${+score.innerText}/10 points`;
+  option_1.style.display = option_2.style.display = option_3.style.display = option_4.style.display = "none";
+  restart.style.display = "inline"
+  img_hid.innerHTML = '<img src="rizz.png" alt="siema">'
+  credits.style.display = "inline";
+}
 
 function first_question() {
   question.innerText = "1. What does HTML stand for?";
@@ -83,41 +93,53 @@ function click_trigger(a) {
     case 1:
       second_question(a);
       counter += 1;
+      if (a == 2) {score.innerText = +score.innerText + 1}
       break;
     case 2:
       third_question(a);
       counter += 1;
+      if (a == 2) {score.innerText = +score.innerText + 1}
       break;
     case 3:
       fourth_question(a);
       counter += 1;
+      if (a == 3) {score.innerText = +score.innerText + 1}
       break;
-    case 4:
+    case 4:     
       fifth_question(a);
       counter += 1;
+      if (a == 4) {score.innerText = +score.innerText + 1}
       break;
     case 5:
       sixth_question(a);
       counter += 1;
+      if (a == 2) {score.innerText = +score.innerText + 1}
       break;
     case 6:
       seventh_question(a);
       counter += 1;
+      if (a == 1) {score.innerText = +score.innerText + 1}
       break;
     case 7:
       eighth_question(a);
       counter += 1;
+      if (a == 3) {score.innerText = +score.innerText + 1}
       break;
     case 8:
       ninth_question(a);
       counter += 1;
+      if (a == 3) {score.innerText = +score.innerText + 1}
       break;
     case 9:
       tenth_question(a);
       counter += 1;
+      if (a == 1) {score.innerText = +score.innerText + 1}
+      break;
+    case 10:
+      finish();
+      if (a == 4) {score.innerText = +score.innerText + 1}
       break;
     default:
       break;
   }
 }
-
