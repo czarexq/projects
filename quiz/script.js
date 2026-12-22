@@ -9,6 +9,10 @@ function finish() {
   img_hid.innerHTML = '<img src="rizz.png" alt="siema">'
   credits.style.display = "inline";
 }
+function restart_site() {
+  location.reload();
+}
+
 
 function first_question() {
   question.innerText = "1. What does HTML stand for?";
@@ -136,8 +140,8 @@ function click_trigger(a) {
       if (a == 1) {score.innerText = +score.innerText + 1}
       break;
     case 10:
-      finish();
       if (a == 4) {score.innerText = +score.innerText + 1}
+      finish();
       break;
     default:
       break;
