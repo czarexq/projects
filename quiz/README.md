@@ -26,9 +26,7 @@ Quick 10 question project
 3. Uznip the zip and enjoy!
 
 ## 📸 Preview
-<img width="1915" height="946" alt="image" src="https://github.com/user-attachments/assets/44c071e8-7175-423c-8465-7e98beb46be3" />
-
-<img width="1919" height="947" alt="image" src="https://github.com/user-attachments/assets/84fecda2-0109-432c-8f15-fcbd95b7f7ff" />
-
+<img width="1901" height="910" alt="Screenshot From 2026-12-22 18-47-04" src="https://github.com/user-attachments/assets/9d75420a-b69c-44fd-9bfd-a62da59b0590" />
+<img width="1920" height="911" alt="Screenshot From 2026-12-22 18-38-30" src="https://github.com/user-attachments/assets/ddf46751-f8fb-40dc-a4e6-2eb93fd8be27" />
 ---
 *Made with 💙 while learning mainly JS*
