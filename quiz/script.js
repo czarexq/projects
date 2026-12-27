@@ -11,9 +11,7 @@ function finish() {
 }
 function restart_site() {
   location.reload();
-  
 }
-
 
 function first_question() {
   question.innerText = "1. What does HTML stand for?";
@@ -85,7 +83,6 @@ function tenth_question() {
   option_3.innerText = "move";
   option_4.innerText = "message";
 }
-
 
 let counter = 0;
 
