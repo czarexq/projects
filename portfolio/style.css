@@ -3,32 +3,62 @@ body {
     font-family: "Montserrat", sans-serif;
     background-color: black;
     font-weight: 700;
+    overflow: hidden;
 }
 
 header {
     display: flex;
-    font-size: 26px;
-    margin-top: 20px;
+    font-size: 27px;
+    margin-top: 35px;
 }
 
 #part1 {
     flex: 4;
     margin-left: 100px;
+    color: #896deb;
 }
-#part2 {
-    flex: 1;
-}
-#part3 {
-    flex: 1;
-}
-#part4 {
-    flex: 1;
-}
+
+#part2,
+#part3,
+#part4,
 #part5 {
     flex: 1;
 }
 
+#part2:hover,
+#part3:hover,
+#part4:hover,
+#part5:hover {
+    color: #896deb;
+}
 
 
+img {
+    width: 600px;
+    height: 800px;
+    border-radius: 300px;
+    margin-left: 100px;
+    margin-top: 20px;
+    flex: 1;
+}
+
+main{
+    display: flex;
+}
+
+section {
+    font-size: 65px;
+    flex:4;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 250px;
+}
+
+#czarexq {
+    margin-left: 15px;
+    font-weight: 800;
+    color: #896deb;
+}
 
 
